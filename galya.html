@@ -223,6 +223,9 @@
   .easy-main-btn:hover { background: var(--coral-dark); }
   .easy-main-btn.vk-btn { background: #3E6B99; }
   .easy-main-btn.vk-btn:hover { background: #32587F; }
+  .easy-main-btn.wa-btn { background: #2F7D57; }
+  .easy-main-btn.wa-btn:hover { background: #256646; }
+  .easy-card.vk-wide { grid-column: 1 / -1; max-width: 560px; width: 100%; justify-self: center; }
   .copy-btn {
     display: inline-flex;
     align-items: center;
@@ -235,6 +238,7 @@
     border: 1.5px solid var(--line);
     font-size: 0.94rem;
     font-weight: 700;
+    text-decoration: none;
   }
   .copy-btn:hover { border-color: var(--coral); }
   .copy-btn.is-copied { background: #D7F0DF; color: #164C2A; border-color: #79B98E; }
@@ -304,11 +308,11 @@
     line-height: 1.25;
   }
 
-  /* Both guides open side-by-side / stacked (NO hidden tabs!) */
+  /* All three guides open side-by-side / stacked (NO hidden tabs!) */
   .open-guides {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
   }
   .guide-box {
     background: var(--card);
@@ -513,6 +517,18 @@
         </article>
 
         <article class="easy-card">
+          <h3>Стикеры для WhatsApp</h3>
+          <p class="easy-desc">Нужно бесплатное приложение Sticker Maker. В WhatsApp лимит 30 картинок на набор, поэтому здесь два файла.</p>
+          <a class="easy-main-btn wa-btn" href="whatsapp/galya_text.wastickers" download>С надписями (21 стикер)</a>
+          <a class="copy-btn" href="whatsapp/galya_notext.wastickers" download>Без надписей (21 стикер)</a>
+          <div class="easy-qr-row">
+            <div class="qr-frame"><svg role="img" aria-label="QR код" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" class="qr-svg"><path fill="#fff" d="M0 0h41v41h-41z"/><path class="qrline" stroke="#2d1b17" d="M2 2.5h7m1 0h1m3 0h1m1 0h1m2 0h1m1 0h5m2 0h1m3 0h7m-37 1h1m5 0h1m5 0h2m1 0h4m1 0h2m1 0h1m4 0h1m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h2m3 0h3m1 0h3m3 0h1m1 0h2m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m3 0h6m1 0h2m1 0h8m2 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m3 0h1m1 0h2m4 0h1m2 0h1m3 0h1m4 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m1 0h1m1 0h1m6 0h2m1 0h1m3 0h2m2 0h1m1 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-28 1h2m3 0h4m1 0h2m1 0h3m1 0h3m-29 1h1m1 0h1m3 0h2m1 0h1m1 0h2m1 0h1m2 0h1m2 0h3m4 0h2m2 0h1m2 0h1m1 0h1m-37 1h1m2 0h1m1 0h1m1 0h1m4 0h1m1 0h1m2 0h1m2 0h1m1 0h1m4 0h5m1 0h4m-36 1h1m1 0h5m2 0h1m2 0h1m1 0h1m1 0h2m1 0h2m1 0h1m1 0h1m1 0h2m2 0h4m1 0h1m-36 1h4m5 0h5m4 0h2m7 0h2m2 0h2m-33 1h1m2 0h6m1 0h1m1 0h1m1 0h2m3 0h1m2 0h2m2 0h2m1 0h2m4 0h1m-37 1h1m2 0h1m5 0h2m2 0h1m1 0h1m3 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h2m1 0h1m2 0h1m-37 1h7m2 0h11m3 0h1m2 0h3m1 0h1m2 0h2m1 0h1m-35 1h1m2 0h1m5 0h1m1 0h1m4 0h2m1 0h1m1 0h2m1 0h3m2 0h3m1 0h1m-36 1h4m2 0h5m1 0h2m1 0h5m1 0h1m2 0h1m4 0h2m4 0h2m-37 1h3m5 0h1m3 0h2m2 0h1m1 0h1m2 0h1m2 0h2m1 0h2m1 0h2m2 0h3m-37 1h1m2 0h1m1 0h2m3 0h3m3 0h4m1 0h2m1 0h4m1 0h2m1 0h1m1 0h1m1 0h1m-37 1h2m3 0h1m1 0h3m1 0h6m1 0h1m3 0h3m2 0h1m1 0h1m1 0h1m1 0h1m-32 1h1m1 0h8m2 0h1m4 0h1m4 0h1m2 0h2m1 0h2m1 0h1m1 0h1m-35 1h4m3 0h4m1 0h8m2 0h2m1 0h2m1 0h2m5 0h1m-33 1h3m4 0h1m3 0h2m2 0h5m1 0h1m1 0h2m4 0h2m1 0h1m-36 1h3m1 0h1m1 0h4m1 0h2m3 0h1m1 0h1m2 0h1m3 0h1m3 0h4m1 0h2m-36 1h1m3 0h2m3 0h3m2 0h1m1 0h1m1 0h4m1 0h1m2 0h1m2 0h2m4 0h1m-36 1h2m1 0h1m2 0h3m2 0h3m5 0h1m1 0h1m3 0h6m4 0h1m-37 1h3m1 0h3m2 0h1m3 0h1m1 0h1m1 0h1m2 0h1m1 0h4m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m-35 1h2m1 0h1m1 0h1m4 0h1m1 0h1m4 0h2m1 0h1m3 0h1m4 0h1m1 0h1m1 0h2m-37 1h2m1 0h1m2 0h3m1 0h1m3 0h2m7 0h2m2 0h6m1 0h1m-27 1h1m1 0h1m3 0h3m1 0h4m1 0h2m2 0h2m3 0h1m3 0h1m-37 1h7m1 0h2m3 0h1m1 0h1m1 0h3m3 0h2m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1m-37 1h1m5 0h1m2 0h2m1 0h1m5 0h1m1 0h2m1 0h2m3 0h1m3 0h1m2 0h2m-37 1h1m1 0h3m1 0h1m3 0h1m3 0h6m1 0h1m2 0h1m2 0h6m-33 1h1m1 0h3m1 0h1m2 0h1m2 0h3m1 0h1m1 0h1m2 0h1m4 0h4m2 0h5m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h4m2 0h1m1 0h2m2 0h2m2 0h2m1 0h1m1 0h2m2 0h2m-37 1h1m5 0h1m2 0h3m2 0h3m1 0h1m3 0h2m4 0h2m2 0h2m-34 1h7m1 0h1m1 0h3m3 0h1m2 0h2m2 0h2m1 0h1m1 0h1m2 0h1m4 0h1"/></svg>
+</div>
+            <p class="qr-caption">Если страница открыта на компьютере, наведи камеру телефона на этот квадрат.</p>
+          </div>
+        </article>
+
+        <article class="easy-card vk-wide">
           <h3>Картинки для ВКонтакте</h3>
           <p class="easy-desc">Здесь все 42 картинки в одном архиве. Их можно отправлять в чатах как обычное фото.</p>
           <a class="easy-main-btn vk-btn" href="https://drive.google.com/file/d/1MW8RN4FyUZleE5coXEfc-IsC2pdtOCyu/view?usp=sharing" target="_blank" rel="noopener noreferrer">Скачать все 42 картинки</a>
@@ -545,7 +561,7 @@
       <div class="section-head">
         <div>
           <h2>Как добавить стикеры</h2>
-          <p class="section-sub">Обе инструкции открыты сразу, ничего переключать не нужно.</p>
+          <p class="section-sub">Все три инструкции открыты сразу, ничего переключать не нужно.</p>
         </div>
       </div>
       <div class="open-guides">
@@ -559,7 +575,16 @@
           <p class="guide-tip">Если приложение не открывается само, нажми «Скопировать ссылку», отправь её себе в «Избранное» в MAX и нажми на ссылку уже там.</p>
         </article>
         <article class="guide-box">
-          <h3>2. Как отправлять во ВКонтакте</h3>
+          <h3>2. Как добавить в WhatsApp</h3>
+          <ol>
+            <li>Установи бесплатное приложение Sticker Maker из магазина приложений на телефоне.</li>
+            <li>Нажми зелёную кнопку «С надписями (21 стикер)» выше и сохрани файл.</li>
+            <li>Открой скачанный файл через Sticker Maker и нажми «Добавить в WhatsApp».</li>
+          </ol>
+          <p class="guide-tip">Точно так же можно добавить и второй файл «Без надписей (21 стикер)».</p>
+        </article>
+        <article class="guide-box">
+          <h3>3. Как отправлять во ВКонтакте</h3>
           <ol>
             <li>Нажми синюю кнопку «Скачать все 42 картинки» и сохрани файлы на телефон.</li>
             <li>В переписке во ВКонтакте нажми на значок фото (скрепку) и выбери нужную картинку.</li>
